@@ -1,9 +1,9 @@
 [package]
 name = "clt-demo"
-version = "3.6.3"
+version = "3.6.4"
 description = "A small application demonstrating the central limit theorem using a Monte Carlo simulation"
 authors = ["CF Matthee"]
-license = "MIT"
+license = "Unlicense"
 repository = "https://github.com/cfmatthee/clt-demo"
 edition = "2021"
 
